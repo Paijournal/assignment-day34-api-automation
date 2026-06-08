@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "bookingId": { "type": "string" },
+    "courtNumber": { "type": "integer" },
+    "reservationDate": { "type": "string" },
+    "startTime": { "type": "string" },
+    "endTime": { "type": "string" },
+    "status": { "type": "string" }
+  },
+  "required": ["bookingId", "courtNumber", "reservationDate", "status"]
+}

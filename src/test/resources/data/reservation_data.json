@@ -1,0 +1,14 @@
+[
+  {
+    "courtNumber": 1,
+    "reservationDate": "2026-06-10",
+    "startTime": "10:00",
+    "endTime": "12:00"
+  },
+  {
+    "courtNumber": 2,
+    "reservationDate": "2026-06-11",
+    "startTime": "14:00",
+    "endTime": "16:00"
+  }
+]
